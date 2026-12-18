@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-cost-meter"
+version = "0.1.0"
+authors = [
+  { name="LpCodes" },
+]
+description = "A lightweight, zero-dependency Python utility to calculate real-time LLM token costs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["llm", "tokens", "openai", "claude", "gemini", "deepseek", "pricing", "cost-calculator", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = []
+
+[project.urls]
+"Homepage" = "https://github.com/LpCodes/token-cost-meter"
+"Bug Tracker" = "https://github.com/LpCodes/token-cost-meter/issues"
+"Source Code" = "https://github.com/LpCodes/token-cost-meter"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+token_cost_meter = ["*.json"]

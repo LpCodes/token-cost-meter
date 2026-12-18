@@ -1,0 +1,47 @@
+{
+  "gpt-4o": {
+    "provider": "openai",
+    "input_cost_per_m": 2.50,
+    "output_cost_per_m": 10.00
+  },
+  "gpt-4o-mini": {
+    "provider": "openai",
+    "input_cost_per_m": 0.15,
+    "output_cost_per_m": 0.60
+  },
+  "claude-3-opus": {
+    "provider": "anthropic",
+    "input_cost_per_m": 15.00,
+    "output_cost_per_m": 75.00
+  },
+  "claude-3-5-sonnet": {
+    "provider": "anthropic",
+    "input_cost_per_m": 3.00,
+    "output_cost_per_m": 15.00
+  },
+  "claude-3-5-haiku": {
+    "provider": "anthropic",
+    "input_cost_per_m": 0.80,
+    "output_cost_per_m": 4.00
+  },
+  "gemini-1.5-pro": {
+    "provider": "google",
+    "input_cost_per_m": 1.25,
+    "output_cost_per_m": 5.00
+  },
+  "gemini-1.5-flash": {
+    "provider": "google",
+    "input_cost_per_m": 0.075,
+    "output_cost_per_m": 0.30
+  },
+  "deepseek-chat": {
+    "provider": "deepseek",
+    "input_cost_per_m": 0.14,
+    "output_cost_per_m": 0.28
+  },
+  "deepseek-reasoner": {
+    "provider": "deepseek",
+    "input_cost_per_m": 0.55,
+    "output_cost_per_m": 2.19
+  }
+}
