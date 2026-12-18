@@ -96,4 +96,4 @@ print(cost["total_cost_usd"])
 
 ## 📄 License
 
-MIT License © 2025 [LpCodes](https://github.com/LpCodes)
+MIT License © 2026[LpCodes](https://github.com/LpCodes)
