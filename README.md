@@ -1,7 +1,7 @@
 # 🪙 token-cost-meter
 
 [![PyPI version](https://img.shields.io/pypi/v/token-cost-meter.svg?color=blue)](https://pypi.org/project/token-cost-meter/)
-[![Downloads](https://static.pepy.tech/badge/token-cost-meter)](https://pepy.tech/project/token-cost-meter)
+[![Downloads](https://img.shields.io/pypi/dm/token-cost-meter.svg?color=orange)](https://pypi.org/project/token-cost-meter/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/token-cost-meter.svg)](https://pypi.org/project/token-cost-meter/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub stars](https://img.shields.io/github/stars/LpCodes/token-cost-meter?style=social)](https://github.com/LpCodes/token-cost-meter)
