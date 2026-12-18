@@ -1,10 +1,11 @@
 # 🪙 token-cost-meter
 
-[![PyPI version](https://img.shields.io/pypi/v/token-cost-meter.svg?color=blue)](https://pypi.org/project/token-cost-meter/)
-[![Downloads](https://img.shields.io/pypi/dm/token-cost-meter.svg?color=orange)](https://pypi.org/project/token-cost-meter/)
-[![Python Versions](https://img.shields.io/pypi/pyversions/token-cost-meter.svg)](https://pypi.org/project/token-cost-meter/)
+[![PyPI version](https://img.shields.io/pypi/v/token-cost-meter?color=blue&cache=1)](https://pypi.org/project/token-cost-meter/)
+[![Downloads](https://img.shields.io/pypi/dm/token-cost-meter?color=orange&cache=1)](https://pypi.org/project/token-cost-meter/)
+[![Python Versions](https://img.shields.io/pypi/pyversions/token-cost-meter?cache=1)](https://pypi.org/project/token-cost-meter/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub stars](https://img.shields.io/github/stars/LpCodes/token-cost-meter?style=social)](https://github.com/LpCodes/token-cost-meter)
+
 
 A lightweight, **zero-dependency** Python library to track, calculate, and audit LLM API token expenses in real time. Works offline with up-to-date model pricing for OpenAI, Anthropic Claude, Google Gemini, and DeepSeek.
 
